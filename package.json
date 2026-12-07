@@ -43,20 +43,20 @@
 		"ws": "^8.23.0"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.8",
-		"@playwright/test": "^1.65.1",
+		"@biomejs/biome": "2.6.10",
+		"@playwright/test": "^1.65.2",
 		"@testing-library/jest-dom": "^8.0.0",
 		"@testing-library/react": "^16.3.3",
-		"@testing-library/user-event": "^14.6.13",
+		"@testing-library/user-event": "^14.6.14",
 		"@types/js-yaml": "^4.0.9",
-		"@types/lodash": "4.17.27",
+		"@types/lodash": "4.17.28",
 		"@types/ws": "^8.18.2",
-		"@vitejs/plugin-react": "^6.3.0",
-		"@vitest/coverage-v8": "5.1.1",
-		"@vitest/ui": "^5.1.1",
-		"axios": "1.21.1",
+		"@vitejs/plugin-react": "^6.3.1",
+		"@vitest/coverage-v8": "5.1.2",
+		"@vitest/ui": "^5.1.2",
+		"axios": "1.22.0",
 		"jsdom": "^31.0.1",
-		"nock": "^15.0.6",
-		"vitest": "^5.1.1"
+		"nock": "^15.0.7",
+		"vitest": "^5.1.2"
 	}
 }
